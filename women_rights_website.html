@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women Rights</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fdf6f9; }
+    header { background: #d63384; color: white; padding: 20px; text-align: center; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; background: #b02a6b; position: sticky; top: 0; }
+    nav button { background: none; border: none; color: white; padding: 12px 16px; cursor: pointer; font-size: 14px; transition: 0.3s; }
+    nav button:hover { background: #8c1f53; }
+    nav button.active-btn { background: white; color: #b02a6b; font-weight: bold; border-radius: 5px; }
+    .tab-content { display: none; padding: 40px; text-align: center; animation: fade 0.5s; }
+    .active { display: block; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    .card { background: white; padding: 20px; margin: 20px auto; border-radius: 10px; max-width: 800px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: left; }
+    footer { background: #d63384; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    ul { text-align: left; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Women Rights</h1>
+  <p>Empowering Women, Building Equality</p>
+</header>
+
+<nav>
+  <button onclick="showTab('home', this)" class="active-btn">Home</button>
+  <button onclick="showTab('about', this)">About</button>
+  <button onclick="showTab('rights', this)">Rights</button>
+  <button onclick="showTab('laws', this)">Laws</button>
+  <button onclick="showTab('challenges', this)">Challenges</button>
+  <button onclick="showTab('society', this)">Role of Society</button>
+  <button onclick="showTab('empowerment', this)">Women Empowerment</button>
+  <button onclick="showTab('importance', this)">Importance</button>
+  <button onclick="showTab('conclusion', this)">Conclusion</button>
+  <button onclick="showTab('contact', this)">Contact</button>
+</nav>
+
+<div id="home" class="tab-content active">
+  <h2>Welcome</h2>
+  <img src="https://images.unsplash.com/photo-1594737625785-cb01f6a3c1b4?auto=format&fit=crop&w=900&q=80" style="width:90%; max-width:600px; border-radius:10px; margin:20px auto; display:block;">
+  <p>Women’s rights are human rights. This platform spreads awareness about equality, safety, and empowerment.</p>
+</div>
+
+<div id="about" class="tab-content">
+  <h2>About Women Rights</h2>
+  <div class="card">
+    <p>Women's rights are the fundamental human rights that guarantee equality, safety, dignity, and freedom for every woman and girl.</p>
+    <p>For centuries, women have fought for equal opportunities in education, employment, property ownership, and political participation. Today, women's rights are recognized globally by the <strong>United Nations</strong>.</p>
+    <p>Women's rights ensure that no one faces discrimination because of gender. They promote fairness and justice in all aspects of life.</p>
+  </div>
+</div>
+
+<div id="rights" class="tab-content">
+  <h2>Key Rights</h2>
+  <div class="card">
+    <h3>Right to Education</h3>
+    <p>Women's rights guarantee equal access to education for all women and girls, helping them build a better future.</p>
+  </div>
+
+  <div class="card">
+    <h3>Right to Equality</h3>
+    <p>Women and men should be treated equally in education, employment, law, and society.</p>
+    <ul>
+      <li>Equal opportunities in jobs and education</li>
+      <li>No gender discrimination</li>
+      <li>Equal pay for equal work</li>
+      <li>Legal protection from violence and harassment</li>
+      <li>Participation in political and social life</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Right to Safety</h3>
+    <p>Every woman has the right to live without fear of violence or harassment.</p>
+    <ul>
+      <li>Freedom from domestic violence and abuse</li>
+      <li>Safe public spaces and workplaces</li>
+      <li>Strong legal protection</li>
+      <li>Right to dignity</li>
+      <li>Access to police and support systems</li>
+    </ul>
+  </div>
+</div>
+
+<div id="laws" class="tab-content">
+  <h2>Important Laws</h2>
+  <div class="card">
+    <p><strong>1. Protection of Women from Domestic Violence Act, 2005</strong><br>Protects women from physical, emotional, and economic abuse.</p>
+    <p><strong>2. Sexual Harassment at Workplace Act, 2013</strong><br>Ensures a safe working environment for women.</p>
+    <p><strong>3. Maternity Benefit Act, 1961</strong><br>Provides maternity leave and job security.</p>
+    <p><strong>4. Dowry Prohibition Act, 1961</strong><br>Prevents dowry-related exploitation and violence.</p>
+  </div>
+</div>
+
+<div id="challenges" class="tab-content">
+  <h2>Challenges Faced by Women</h2>
+  <div class="card">
+    <p><strong>Gender Discrimination:</strong> Unequal treatment in family, society, and workplace. Stereotypes and gender bias limit opportunities, and preference for boys still exists in many regions.</p>
+
+    <p><strong>Violence & Harassment:</strong> Includes domestic violence, street harassment, and abuse. Lack of strict laws and punishment in some areas leads to fear, trauma, and mental stress.</p>
+
+    <p><strong>Unequal Pay:</strong> Women often earn less for the same work. Wage gaps, limited promotions, and economic dependence are common issues.</p>
+
+    <p><strong>Lack of Access to Education:</strong> Girls drop out due to poverty, early marriage, limited schools in rural areas, and safety concerns.</p>
+
+    <p><strong>Lack of Political Representation:</strong> Few women are in leadership and decision-making roles, leading to limited representation in government and policies.</p>
+
+    <p>Overcoming these challenges requires awareness, support, and strong policies for gender equality.</p>
+  </div>
+</div>
+
+<div id="society" class="tab-content">
+  <h2>Role of Society</h2>
+  <div class="card">
+    <p>As a society, we play an important role in promoting and protecting women's rights. When people respect women, treat them equally, and support their growth, it helps create a fair and progressive environment.</p>
+    <p>Society can bring positive change by encouraging equal opportunities, spreading awareness, and standing against discrimination and injustice faced by women.</p>
+    <ul>
+      <li><strong>Encourage Girls' Education:</strong> Families and communities should motivate girls to study and achieve their goals.</li>
+      <li><strong>Promote Gender Equality:</strong> Treat men and women equally in education, work, and decision-making.</li>
+      <li><strong>Support Women in Leadership:</strong> Encourage women to take leadership roles in politics, business, and society.</li>
+      <li><strong>Spread Awareness:</strong> Educate people about women's rights and the importance of respecting and protecting them.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="empowerment" class="tab-content">
+  <h2>Women Empowerment</h2>
+  <div class="card">
+    <p>Women empowerment means giving women the power, freedom, and equal opportunities to make their own decisions in life and participate fully in society. It includes access to education, employment, rights, and respect, so that women can live with dignity and independence.</p>
+    <p><em>"Women empowerment is not just about giving rights, but about creating an environment where women can realize their full potential."</em></p>
+    <p>According to Amartya Sen, development is not just about economic growth but about expanding people's freedoms and capabilities. In this context, women empowerment means enabling women to have the freedom to choose their own paths, make decisions, and achieve their potential without discrimination.</p>
+    <p>In simple words, women empowerment is about creating a society where women are not limited by gender but are supported to grow, lead, and succeed equally as men.</p>
+  </div>
+</div>
+
+
+<div id="importance" class="tab-content">
+  <h2>Importance of Women Empowerment</h2>
+  <div class="card">
+    <p>Women's empowerment is important for several reasons, including:</p>
+
+    <p><strong>Gender Equality:</strong> Women's empowerment is essential for achieving gender equality, which is a fundamental human right. Gender equality means that women and men have equal rights, opportunities, and resources, and can participate equally in all aspects of life.</p>
+
+    <p><strong>Economic Growth:</strong> Women's empowerment is also important for economic growth and development. When women have equal access to education, employment, and other opportunities, they are better able to contribute to the economy and society as a whole.</p>
+  </div>
+</div>
+
+<div id="conclusion" class="tab-content">
+  <h2>Conclusion</h2>
+  <div class="card">
+    <p>Women's rights are an essential part of creating a fair, just, and progressive society. When women are given equal opportunities in education, employment, healthcare, and decision-making, the entire community benefits.</p>
+
+    <p>Protecting women's rights not only ensures dignity, safety, and respect for women but also strengthens families and promotes sustainable development.</p>
+
+    <p>However, achieving true gender equality requires continuous efforts from governments, societies, and individuals. By spreading awareness, supporting women's education, and standing against discrimination and violence, we can build a society where every woman is empowered to reach her full potential.</p>
+
+    <p><strong>Empowering women ultimately means empowering the whole nation.</strong></p>
+  </div>
+</div>
+
+<div id="contact" class="tab-content">
+  <h2>Contact</h2>
+  <p>Email: ayushiyadav03012004@gmail.com</p>
+</div>
+
+<footer>
+  <p>© 2026 Women Rights Project</p>
+</footer>
+
+<script>
+  function showTab(tabId, btn) {
+    let tabs = document.querySelectorAll('.tab-content');
+    tabs.forEach(tab => tab.classList.remove('active'));
+
+    let buttons = document.querySelectorAll('nav button');
+    buttons.forEach(b => b.classList.remove('active-btn'));
+
+    let selectedTab = document.getElementById(tabId);
+    if (selectedTab) selectedTab.classList.add('active');
+    if (btn) btn.classList.add('active-btn');
+  }
+</script>
+
+</body>
+</html>
